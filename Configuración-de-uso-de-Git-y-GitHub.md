@@ -28,5 +28,22 @@ Ahora volvemos al gitbush y ejecutamos el siguiente comando: git clone (Link cop
 ![image](https://github.com/user-attachments/assets/9529a8bc-6234-424d-8ecc-bacf47d38d67)
 
 ## Septimo paso
-Abrimos Netbeans
+Abrimos NetBeans y creamos un nuevo proyecto con la ubicación de la carpeta clonada
+
+![image](https://github.com/user-attachments/assets/ef425ed3-fdad-4a17-a9d0-23480364bcc1)
+
+## Octavo paso 
+Ubicamos lo que nos indique el profesor como:
+
+![image](https://github.com/user-attachments/assets/6d9d3451-b238-4c27-a20a-01a7102d689f)
+
+## Noveno paso
+Regresamos a GitBush y ubicamos los siguientes códigos para subirlo a Github
+
+![image](https://github.com/user-attachments/assets/15c9a950-91cf-4488-b98c-eab57dbd8ba3)
+
+## Decimo paso 
+Comprobamos que todo este correctamente subido en GitHub 
+![image](https://github.com/user-attachments/assets/bfcb5c9e-897a-4f0e-8446-c4844a059a7e)
+
 
